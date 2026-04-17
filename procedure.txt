@@ -1,0 +1,12 @@
+steps for this.
+1) install fastapi and uvicorn
+2) write code
+from fastapi import FastAPI
+
+app = FastAPI()
+
+app.get("/")
+def greet():
+    return "Welcome, this is my first Task";
+
+3) exxecute using python -m uvicorn main:app -- reload
